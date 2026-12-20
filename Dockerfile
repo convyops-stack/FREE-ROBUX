@@ -1,4 +1,4 @@
 FROM nginx:alpine
-COPY index.html /usr/share/nginx/html/index.html
 COPY nginx.conf /etc/nginx/conf.d/default.conf
+COPY index.html banner.webp /usr/share/nginx/html/
 EXPOSE 10000
